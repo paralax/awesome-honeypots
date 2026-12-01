@@ -571,6 +571,10 @@ Discover more awesome lists at [sindresorhus/awesome](https://github.com/sindres
   - [ovizart](https://github.com/oguzy/ovizart) - Visual analysis for network traffic.
   - [SSH-Radar](https://github.com/antonsatt/ssh-radar) - Real-time monitoring and visualization of failed SSH login attempts with geolocation and Grafana dashboards.
 
+- Datasets
+
+  - [Bear Builds Honeynet](https://github.com/beartester34/bearbuilds-honeynet) - One year of scrubbed honeypot events from a single sensor (SSH, MySQL, VPN and web panels, plus emulated AI and developer tools such as Ollama, MCP and the Docker and Kubernetes APIs), with IP blocklists and credential wordlists, under CC BY 4.0.
+
 ## Guides
 
 - [T-Pot: A Multi-Honeypot Platform](https://dtag-dev-sec.github.io/mediator/feature/2015/03/17/concept.html)
