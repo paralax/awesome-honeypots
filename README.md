@@ -176,6 +176,7 @@ Discover more awesome lists at [sindresorhus/awesome](https://github.com/sindres
   - [ciscoasa_honeypot](https://github.com/cymmetria/ciscoasa_honeypot) A low interaction honeypot for the Cisco ASA component capable of detecting CVE-2018-0101, a DoS and remote code execution vulnerability.
   - [miniprint](https://github.com/sa7mon/miniprint) - A medium interaction printer honeypot.
   - [FortiGate SSL-VPN Honeypot](https://github.com/PeterGabaldon/Fortigate.VPN-SSL.Honeypot) - Mimics FortiGate SSL-VPN devices to capture brute-force attempts, symlink exploit probes, and malicious IP telemetry.
+  - [proxea](https://github.com/proxea/proxea) - Self-hosted defensive reverse proxy built on active deception: honeypot paths, canary URLs, credential canaries, ghost tarpits, and an infinite poison maze for hostile crawlers.
 
 - Botnet C2 tools
 
