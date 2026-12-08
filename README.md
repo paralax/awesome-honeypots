@@ -576,6 +576,7 @@ Discover more awesome lists at [sindresorhus/awesome](https://github.com/sindres
 - [T-Pot: A Multi-Honeypot Platform](https://dtag-dev-sec.github.io/mediator/feature/2015/03/17/concept.html)
 - [Honeypot (Dionaea and kippo) setup script](https://github.com/andrewmichaelsmith/honeypot-setup-script/)
 - [The Security Canary Maturity Model](https://tracebit.com/blog/the-security-canary-maturity-model)
+- [HoneypotFind](https://github.com/ryzetv7505/HoneypotFind) - Static analyses, YARA rules and IOC feeds from multi-protocol honeypot captures.
 
 - Deployment
 
