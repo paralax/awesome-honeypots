@@ -21,6 +21,7 @@ Discover more awesome lists at [sindresorhus/awesome](https://github.com/sindres
 
 ## Commercial Honepots 
 - [honerix](https://www.honerix.com) - Honerix is a distributed system for capturing web-based attacks. Honerix works by simulating vulnerable applications, with the goal of pushing attackers into deploying their malicious payload.
+- [Anantis TrapEye](https://anantis.io/) - Enterprise decoys emulating 10+ protocols (SSH with a sandboxed shell, SMB, RDP, FTP) with an AI tarpit to detect lateral movement.
 
 ## <a name="honeypots"></a> Honeypots
 - [awesome-pcaptools](https://github.com/caesar0301/awesome-pcaptools) - Useful in network traffic analysis.
