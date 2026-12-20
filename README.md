@@ -516,6 +516,7 @@ Discover more awesome lists at [sindresorhus/awesome](https://github.com/sindres
 - Honeytokens
   - [AgentDecoy](https://github.com/KyleClouthier/agentdecoy) - Web decoys and honeytokens for the AI-agent era: fake .env files, AI API keys, MCP configs and admin logins that log and label scripts versus AI agents (Express, Next.js, Cloudflare Workers, Firebase, PHP).
   - [CanaryTokens](https://github.com/thinkst/canarytokens) - Self-hostable honeytoken generator and reporting dashboard; demo version available at [CanaryTokens.org](https://canarytokens.org/generate).
+  - [Compass](https://github.com/beamreach-ai/compass) - Plants honeytokens (decoy AWS IAM keys, database passwords, SSH keys, S3 objects) in AWS workloads as Terraform pull requests and alerts when one is used; see the [guide to AWS canary credentials](https://beamreach.ai/docs/aws-canary-credentials.html).
   - [dcept](https://github.com/secureworks/dcept) - Tool for deploying and detecting use of Active Directory honeytokens.
   - [Decoy](https://github.com/nizartuanku/decoy) - Self-hosted canary tokens and honeypot services in a single Go binary; web tokens, document beacons, and traps that log every credential tried.
   - [decoy-kit](https://github.com/falsetrailhq/decoy-kit) - Self-hosted generator and listener for honeytoken files (.env, kubeconfig, MCP client config, .git-credentials, .npmrc, SSH config) that alert when their credentials are used against your own domain.
