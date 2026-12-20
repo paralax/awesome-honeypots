@@ -137,7 +137,7 @@ Discover more awesome lists at [sindresorhus/awesome](https://github.com/sindres
   - [WhiteFace Honeypot](https://github.com/csirtgadgets/csirtg-honeypot) - Twisted based honeypot for WhiteFace.
  
 - Distributed Honeypots
-
+  - [Dataforge Honeypot](https://github.com/carlvon1800/honeypot-detector) - Simple and effective honeypot system with real world penetration test experience.  Single node at no charge.
   - [DemonHunter](https://github.com/RevengeComing/DemonHunter) - Low interaction honeypot server.
   - [HoneyWire](https://github.com/andreicscs/HoneyWire) - A fully distributed, self-hosted, zero-agent deception platform built on hardened distroless containers. Turn any linux box into a canary in under 60 seconds.
 
