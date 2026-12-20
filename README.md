@@ -168,7 +168,7 @@ Discover more awesome lists at [sindresorhus/awesome](https://github.com/sindres
    
 
 - Other/random
-
+  - [Adaptive AI Honeypot System](https://github.com/Varunpoojari/Adaptive_AI_Honeypot_System) - ML-driven adaptive honeypot with attacker behavioural profiling and reinforcement learning.
   - [CitrixHoneypot](https://github.com/MalwareTech/CitrixHoneypot) - Detect and log CVE-2019-19781 scan and exploitation attempts.
   - [Damn Simple Honeypot (DSHP)](https://github.com/naorlivne/dshp) - Honeypot framework with pluggable handlers.
   - [dicompot](https://github.com/nsmfoo/dicompot) - DICOM Honeypot.
