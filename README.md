@@ -368,7 +368,7 @@ Discover more awesome lists at [sindresorhus/awesome](https://github.com/sindres
 - Honeyd stats
   - [Honeydsum.pl](https://github.com/DataSoft/Honeyd/blob/master/scripts/misc/honeydsum-v0.3/honeydsum.pl)
 
-*(plus [Honeyd](https://github.com/provos/honeyd) itself - see [Related Lists](#related-lists) of the honeynet ecosystem; the master file's "See honeyd tools" cross-reference should point here.)*
+*(plus [Honeyd](https://github.com/provos/honeyd) itself*
 
 ## Network and Artifact Analysis
 
