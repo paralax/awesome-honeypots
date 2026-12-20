@@ -85,6 +85,7 @@ Discover more awesome lists at [sindresorhus/awesome](https://github.com/sindres
 - [honeyup](https://github.com/LogoiLab/honeyup) - An uploader honeypot designed to look like poor website security.
 - [iis-honeypot](https://github.com/gncnpk/nemesiis-honeypot) - Low-interaction IIS honeypot for NemesIIS CVE-2026-142748, logs exploit attempts as JSON, publishes IoCs and sample logs, optional AbuseIPDB/Spamhaus reporting.
 - [Lophiid](https://github.com/mrheinen/lophiid/) - Distributed web application honeypot to interact with large scale exploitation attempts.
+- [mir4ge-nginx](https://github.com/b44x/mir4ge-nginx) - nginx module that sets honeypot traps for web scanners and AI pentest agents: believable decoy files, 404-burst detection, payload signatures and silent tarpit bans.
 - [MirageMesh](https://github.com/Parsa-Emami/Miragemesh) - Self-hosted HTTP honeypot monitoring with authenticated sensors, durable offline spooling, and scoped incident review.
 - [modpot](https://github.com/referefref/modpot) - Modular web application honeypot framework and management application written in Golang, making use of gin framework.
 - [Net Ward](https://github.com/Dragon-Lady/netward-standalone) - Local reverse proxy that answers known scanner probes with decoy responses and logs them, shielding small HTTP services.
