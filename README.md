@@ -40,6 +40,7 @@ Discover more awesome lists at [sindresorhus/awesome](https://github.com/sindres
     - [Delilah](https://github.com/Novetta/delilah) - An Elasticsearch Honeypot written in Python.
     - [ESPot](https://github.com/mycert/ESPot) - An Elasticsearch honeypot written in NodeJS, to capture every attempts to exploit CVE-2014-3120.
     - [Elastic honey](https://github.com/jordan-wright/elastichoney) - A Simple Elasticsearch Honeypot.
+    - [Hedgerow](https://github.com/benc-data/hedgerow) - Field-level encryption proxy for PostgreSQL and MongoDB that sends a webhook alert when planted canary records are read.
     - [HoneyMysql](https://github.com/xiaoxiaoleo/HoneyMysql) - A simple Mysql honeypot project.
     - [MongoDB-HoneyProxy](https://github.com/Plazmaz/MongoDB-HoneyProxy) - A MongoDB honeypot proxy.
     - [NoSQLpot](https://github.com/torque59/nosqlpot) - The NoSQL Honeypot Framework.
