@@ -158,6 +158,7 @@ Discover more awesome lists at [sindresorhus/awesome](https://github.com/sindres
  
 - Distributed Honeypots
   - [Dataforge Honeypot](https://github.com/carlvon1800/honeypot-detector) - Simple and effective honeypot system with real world penetration test experience.  Single node at no charge.
+  - [Deceptionfield](https://github.com/ahmadjehad2000/deceptionfield) - Self-hosted, multi-tenant deception platform with network and endpoint decoys, canary tokens and honey cloud and identity credentials.
   - [DemonHunter](https://github.com/RevengeComing/DemonHunter) - Low interaction honeypot server.
   - [HoneyWire](https://github.com/andreicscs/HoneyWire) - A fully distributed, self-hosted, zero-agent deception platform built on hardened distroless containers. Turn any linux box into a canary in under 60 seconds.
 
