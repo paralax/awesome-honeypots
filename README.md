@@ -123,6 +123,7 @@ Discover more awesome lists at [sindresorhus/awesome](https://github.com/sindres
 
 - [Adaptive AI Honeypot System](https://github.com/Varunpoojari/Adaptive_AI_Honeypot_System) - ML-driven adaptive honeypot with attacker behavioural profiling and reinforcement learning.
 - [agent-trap](https://github.com/iam1980/agent-trap) - Web deception kit that detects, fingerprints and attributes AI agents and scanners with a deterministic fake admin maze and per-visitor canary credentials (Docker, Express, Next.js, Cloudflare Workers).
+- [agent-canary](https://github.com/DorianChn/agent-canary) - Canary tripwires for AI coding agents: inert decoy MCP tools (fake wire transfer, prod-secrets reader, sudo shell) plus unique canary tokens planted in honeypot files; any touch is a zero-false-positive signal that the agent was hijacked by prompt injection.
 - [galah](https://github.com/0x4D31/galah) - An LLM-powered web honeypot using the OpenAI API.
 - [GenAIPot](https://github.com/ls1911/GenAIPot) - The first A.I based open source honeypot. Supports POP3 and SMTP protocols and generates content using A.I based on user description.
   - [HoneyGPT](https://github.com/zyw-286/HoneyGPT) - LLM-powered SSH/Telnet honeypot on Cowrie that analyzes attacker intent in real time and returns intent-tailored, stateful responses to prolong engagement at low cost, while logging attack behavior for analysis (Computer Networks 2026).
@@ -265,11 +266,18 @@ Discover more awesome lists at [sindresorhus/awesome](https://github.com/sindres
 - [YALIH (Yet Another Low Interaction Honeyclient)](https://github.com/Masood-M/yalih) - Low-interaction client honeypot designed to detect malicious websites through signature, anomaly, and pattern matching techniques.
 
 ### Honeytokens
+- [AgentDecoy](https://github.com/KyleClouthier/agentdecoy) - Web decoys and honeytokens for the AI-agent era: fake .env files, AI API keys, MCP configs and admin logins that log and label scripts versus AI agents (Express, Next.js, Cloudflare Workers, Firebase, PHP).
+- [BaitGuard](https://github.com/socialtommy/BaitGuard) - Windows bait-file guard that plants decoy wallets, browser credential stores and documents, and freezes any process that touches them.
 - [CanaryTokens](https://github.com/thinkst/canarytokens) - Self-hostable honeytoken generator and reporting dashboard; demo version available at CanaryTokens.org.
+- [Compass](https://github.com/beamreach-ai/compass) - Plants honeytokens (decoy AWS IAM keys, database passwords, SSH keys, S3 objects) in AWS workloads as Terraform pull requests and alerts when one is used; see the [guide to AWS canary credentials](https://beamreach.ai/docs/aws-canary-credentials.html).
 - [dcept](https://github.com/secureworks/dcept) - Tool for deploying and detecting use of Active Directory honeytokens.
+- [Decoy](https://github.com/nizartuanku/decoy) - Self-hosted canary tokens and honeypot services in a single Go binary; web tokens, document beacons, and traps that log every credential tried.
+- [decoy-kit](https://github.com/falsetrailhq/decoy-kit) - Self-hosted generator and listener for honeytoken files (.env, kubeconfig, MCP client config, .git-credentials, .npmrc, SSH config) that alert when their credentials are used against your own domain.
 - [Honeybits](https://github.com/0x4D31/honeybits) - Simple tool designed to enhance the effectiveness of your traps by spreading breadcrumbs and honeytokens across your production servers and workstations to lure the attacker toward your honeypots.
 - [HoneyLambda](https://github.com/0x4D31/honeylambda) - Simple, serverless application designed to create and monitor URL honeytokens, on top of AWS Lambda and Amazon API Gateway.
+- [Honeytokens as Code](https://github.com/Dradradre/honeytokens-as-code) - MCP server, agent skill and CLI that let AI coding agents plant AWS canary keys and webhook honeytokens in repositories, with CloudTrail, Slack and Discord alerts.
 - [honeyku](https://github.com/0x4D31/honeyku) - Heroku-based web honeypot that can be used to create and monitor fake HTTP endpoints (i.e. honeytokens).
+- [Lure](https://github.com/SilentMesh-Systems/Lure) - Self-hosted credential honeytokens that alert when a decoy credential is used.
 - [Tracebit Community Edition](https://tracebit.com/) - Online free canary tokens (AWS, SSH, Email, Web).
 
 ### Anti-Honeypot / Honeypot Detection
@@ -303,6 +311,7 @@ Discover more awesome lists at [sindresorhus/awesome](https://github.com/sindres
 - [Heralding](https://github.com/johnnykv/heralding) - Credentials catching honeypot.
 - [HoneyWRT](https://github.com/CanadianJeff/honeywrt) - Low interaction Python honeypot designed to mimic services or ports that might get targeted by attackers.
 - [HoneySat](https://github.com/HoneySat/honeysat-deploy) - Mimics multiple satellite missions.
+- [Honeypot (Discord)](https://github.com/RiskyMH/Honeypot) - A Discord honeypot that uses decoy channels to detect and automatically remove malicious accounts.
 - [Hontel](https://github.com/stamparm/hontel) - Telnet Honeypot.
 - [imap-honey](https://github.com/yvesago/imap-honey) - IMAP honeypot written in Golang.
 - [IPP Honey](https://gitlab.com/bontchev/ipphoney) - A honeypot for the Internet Printing Protocol.
@@ -343,6 +352,7 @@ Discover more awesome lists at [sindresorhus/awesome](https://github.com/sindres
 - [Docker honeynet](https://github.com/sreinhardt/Docker-Honeynet) - Several Honeynet tools set up for Docker containers.
 - [Dockerpot](https://github.com/mrschyte/dockerpot) - Docker based honeypot.
 - [honey_ports](https://github.com/run41/honey_ports) - Very simple but effective docker deployed honeypot to detect port scanning in your environment.
+- [honeyfs](https://github.com/referefref/honeyfs) - Tool to create artificial file systems for medium/high interaction honeypots.
 - [HoneyWire](https://github.com/andreicscs/HoneyWire) - A fully distributed, self-hosted, zero-agent deception platform built on hardened distroless containers. Turn any linux box into a canary in under 60 seconds.
 - [Manuka](https://github.com/andrewmichaelsmith/manuka) - Docker based honeypot (Dionaea and Kippo).
 - [mhn-core-docker](https://github.com/MattCarothers/mhn-core-docker) - Core elements of the Modern Honey Network implemented in Docker.
@@ -435,6 +445,8 @@ Discover more awesome lists at [sindresorhus/awesome](https://github.com/sindres
   - [ovizart](https://github.com/oguzy/ovizart) - Visual analysis for network traffic.
   - [SSH-Radar](https://github.com/antonsatt/ssh-radar) - Real-time monitoring and visualization of failed SSH login attempts with geolocation and Grafana dashboards.
   - [The Intelligent HoneyNet](https://github.com/jpyorre/IntelligentHoneyNet) - Create actionable information from honeypots.
+- Datasets
+  - [Bear Builds Honeynet](https://github.com/beartester34/bearbuilds-honeynet) - One year of scrubbed honeypot events from a single sensor (SSH, MySQL, VPN and web panels, plus emulated AI and developer tools such as Ollama, MCP and the Docker and Kubernetes APIs), with IP blocklists and credential wordlists, under CC BY 4.0.
 
 ## Historic / Unmaintained
 - [Amun](http://amunhoney.sourceforge.net) - Vulnerability emulation honeypot. ⚠ site down
@@ -465,12 +477,16 @@ Discover more awesome lists at [sindresorhus/awesome](https://github.com/sindres
 - [T-Pot: A Multi-Honeypot Platform](https://dtag-dev-sec.github.io/mediator/feature/2015/03/17/concept.html)
 - [Honeypot (Dionaea and kippo) setup script](https://github.com/andrewmichaelsmith/honeypot-setup-script/)
 - [The Security Canary Maturity Model](https://tracebit.com/blog/the-security-canary-maturity-model)
+- [HoneypotFind](https://github.com/ryzetv7505/HoneypotFind) - Static analyses, YARA rules and IOC feeds from multi-protocol honeypot captures.
 - Deployment
   - [Dionaea and EC2 in 20 Minutes](http://andrewmichaelsmith.com/2012/03/dionaea-honeypot-on-ec2-in-20-minutes/) - Tutorial on setting up Dionaea on an EC2 instance.
   - [Using a Raspberry Pi honeypot to contribute data to DShield/ISC](https://isc.sans.edu/diary/22680) - The Raspberry Pi based system will allow us to maintain one code base that will make it easier to collect rich logs beyond firewall logs.
   - [honeypotpi](https://github.com/free5ty1e/honeypotpi) - Script for turning a Raspberry Pi into a HoneyPot Pi.
+  - [Running a DNS Honeypot: 24 Hours of Data](https://github.com/tg12/dns-honeypot) - Unbound-based DNS honeypot with live public Prometheus/Loki/Grafana threat dashboards.
 - Research Papers
   - [Honeypot research papers](https://github.com/shbhmsingh72/Honeypot-Research-Papers) - PDFs of research papers on honeypots.
   - [vEYE](https://link.springer.com/article/10.1007%2Fs10115-008-0137-3) - Behavioral footprinting for self-propagating worm detection and profiling.
   - [The Tularosa Study: An Experimental Design and Implementation to Quantify the Effectiveness of Cyber Deception](https://www.osti.gov/servlets/purl/1524844)
   - ['It's Not Paranoia If They're Really After You': When Announcing Deception Technology Can Change Attacker Decisions](https://scholarspace.manoa.hawaii.edu/items/88cd00a5-914f-456e-a322-01c22fd5b7d7)
+  - [When to Deceive: A Cross-Layer Stackelberg Game Framework for Strategic Timing of Cyber Deception](https://arxiv.org/pdf/2505.21244)
+  - [What scanners look for on a new website](https://cybersecurity.acidripp.com/en/research/what-scanners-look-for/) - Web honeypot observations covering the files automated scanners request and how those requests are counted.
