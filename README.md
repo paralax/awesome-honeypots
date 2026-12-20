@@ -398,6 +398,7 @@ Discover more awesome lists at [sindresorhus/awesome](https://github.com/sindres
 
 - SSH Honeypots
 
+  - [BeeFlag](https://github.com/alexandru-rusuu/beeflag) - SSH and HTTP honeypot with a live dashboard, session replay and static analysis of uploaded files.
   - [Blacknet](https://github.com/morian/blacknet) - Multi-head SSH honeypot system.
   - [Cowrie](https://github.com/cowrie/cowrie) - Cowrie SSH Honeypot (based on kippo).
   - [DShield docker](https://github.com/xme/dshield-docker) - Docker container running cowrie with DShield output enabled.
