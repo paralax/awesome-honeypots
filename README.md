@@ -115,6 +115,7 @@ Discover more awesome lists at [sindresorhus/awesome](https://github.com/sindres
 - Service Honeypots
   - [ADBHoney](https://github.com/huuck/ADBHoney) - Low interaction honeypot that simulates an Android device running Android Debug Bridge (ADB) server process.
   - [AMTHoneypot](https://github.com/packetflare/amthoneypot) - Honeypot for Intel's AMT Firmware Vulnerability CVE-2017-5689.
+  - [cupspot-2024-47177](https://github.com/referefref/cupspot-2024-47177) - CUPS (IPP) honeypot for detecting exploitation attempts against CVE-2024-47177.
   - [ddospot](https://github.com/aelth/ddospot) - NTP, DNS, SSDP, Chargen and generic UDP-based amplification DDoS honeypot.
   - [dionaea](https://github.com/DinoTools/dionaea) - Home of the dionaea honeypot.
   - [dhp](https://github.com/ciscocsirt/dhp) - Simple Docker Honeypot server emulating small snippets of the Docker HTTP API.
@@ -138,6 +139,7 @@ Discover more awesome lists at [sindresorhus/awesome](https://github.com/sindres
   - [Lyrebird](https://hub.docker.com/r/lyrebird/honeypot-base/) - Modern high-interaction honeypot framework.
   - [MICROS honeypot](https://github.com/Cymmetria/micros_honeypot) - Low interaction honeypot to detect CVE-2018-2636 in the Oracle Hospitality Simphony component of Oracle Hospitality Applications (MICROS).
   - [node-ftp-honeypot](https://github.com/christophe77/node-ftp-honeypot) - FTP server honeypot in JS.
+  - [OpenAIPot](https://github.com/referefref/OpenAIPot) - OpenAI API compatible honeypot gateway that serves lure API keys and prompt injection to attackers while passing valid requests through.
   - [PromptPot](https://github.com/ta-061/promptpot) - Low interaction honeypot imitating HTTP APIs of local LLM/AI services (Ollama, LM Studio, vLLM, Gradio, ComfyUI) and logging full requests including prompts, standalone or alongside T-Pot.
   - [pyrdp](https://github.com/gosecure/pyrdp) - RDP man-in-the-middle and library for Python 3 with the ability to watch connections live or after the fact.
   - [rdppot](https://github.com/kryptoslogic/rdppot) - RDP honeypot
@@ -228,6 +230,9 @@ Discover more awesome lists at [sindresorhus/awesome](https://github.com/sindres
 - Dynamic Deception Tool
 
   - [Mimicry](https://github.com/chaitin/mimicry) - Mimicry is a dynamic deception tool that actively deceives an attacker during exploitation and post-exploitation.
+  - [howls-moving-docker](https://github.com/referefref/howls-moving-docker) - Moving target defence orchestration for Docker containers.
+  - [proxmox-moving-castle](https://github.com/referefref/proxmox-moving-castle) - Moving target defence orchestration for Proxmox LXC containers and VMs.
+  - [sinon](https://github.com/referefref/sinon) - Automates burn-in of Windows deception hosts (user personalisation, application installs, web browsing) so they look lived-in.
 
 - Low interaction honeypot (router back door)
 
@@ -334,6 +339,7 @@ Discover more awesome lists at [sindresorhus/awesome](https://github.com/sindres
   - [HPfriends](http://hpfriends.honeycloud.net/#/home) - Honeypot data-sharing platform.
     - [hpfriends - real-time social data-sharing](https://heipei.io/sigint-hpfriends/) - Presentation about HPFriends feed system
   - [HPFeeds](https://github.com/rep/hpfeeds/) - Lightweight authenticated publish-subscribe protocol.
+  - [jamesbrine.com.au](https://jamesbrine.com.au/cve/) - CVE exploitation intelligence, daily IP threat feeds and STIX2 reports from a global honeypot sensor network.
 
 - Central management tool
 
@@ -418,6 +424,7 @@ Discover more awesome lists at [sindresorhus/awesome](https://github.com/sindres
   - [honeyssh](https://github.com/ppacher/honeyssh) - Credential dumping SSH honeypot with statistics.
   - [hornet](https://github.com/czardoz/hornet) - Medium interaction SSH honeypot that supports multiple virtual hosts.
   - [ssh-auth-logger](https://github.com/JustinAzoff/ssh-auth-logger) - Low/zero interaction SSH authentication logging honeypot.
+  - [ssh-honey-gateway](https://github.com/referefref/ssh-honey-gateway) - SSH gateway that forwards connections with matching credentials or keys to deception environments and all others to the real server.
   - [ssh-auth-logger](https://github.com/GAS85/ssh-auth-logger) - Simple SSH and Telnet authentication logging honeypot with automatic AbuseIPDB reporting. Evolution of [ssh-auth-logger](https://github.com/JustinAzoff/ssh-auth-logger).
   - [ssh-honeypot](https://github.com/droberson/ssh-honeypot) - Fake sshd that logs IP addresses, usernames, and passwords.
   - [ssh-honeypot](https://github.com/amv42/sshd-honeypot) - Modified version of the OpenSSH deamon that forwards commands to Cowrie where all commands are interpreted and returned.
@@ -465,6 +472,7 @@ Discover more awesome lists at [sindresorhus/awesome](https://github.com/sindres
 
   - [Mail::SMTP::Honeypot](https://metacpan.org/pod/release/MIKER/Mail-SMTP-Honeypot-0.11/Honeypot.pm) - Perl module that appears to provide the functionality of a standard SMTP server.
   - [Mailoney](https://github.com/phin3has/mailoney) - SMTP honeypot written in python.
+  - [mailoney-ng](https://github.com/referefref/mailoney-ng) - Fork of Mailoney rewritten for current async libraries, with detection mitigation, daemonisation and extended logging.
   - [SendMeSpamIDS.py](https://github.com/johestephan/VerySimpleHoneypot) - Simple SMTP fetch all IDS and analyzer.
   - [Shiva](https://github.com/shiva-spampot/shiva) - Spam Honeypot with Intelligent Virtual Analyzer.
     - [Shiva The Spam Honeypot Tips And Tricks For Getting It Up And Running](https://www.pentestpartners.com/security-blog/shiva-the-spam-honeypot-tips-and-tricks-for-getting-it-up-and-running/)
