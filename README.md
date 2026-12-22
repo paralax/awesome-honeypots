@@ -330,6 +330,7 @@ Discover more awesome lists at [sindresorhus/awesome](https://github.com/sindres
 - [portlurker](https://github.com/bartnv/portlurker) - Port listener in Rust with protocol guessing and safe string display.
 - [proxea](https://github.com/proxea/proxea) - Self-hosted defensive reverse proxy built on active deception: honeypot paths, canary URLs, credential canaries, ghost tarpits, and an infinite poison maze for hostile crawlers.
 - [SIREN](https://github.com/blaverick62/SIREN) - Semi-Intelligent HoneyPot Network - HoneyNet Intelligent Virtual Environment.
+- [tcpTrigger](https://github.com/r-smith/tcpTrigger) - Turns a Windows system into an internal network decoy that alerts on any connection attempt, port scan, or ping, without opening any ports.
 - [TelnetHoney](https://github.com/balte/TelnetHoney) - Simple telnet honeypot.
 - [UDPot Honeypot](https://github.com/jekil/UDPot) - Simple UDP/DNS honeypot scripts.
 - [Yet Another Fake Honeypot (YAFH)](https://github.com/fnzv/YAFH) - Simple honeypot written in Go.
