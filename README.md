@@ -339,6 +339,7 @@ Discover more awesome lists at [sindresorhus/awesome](https://github.com/sindres
 - [Hale](https://github.com/pjlantz/Hale) - Botnet command and control monitor.
 
 ## Threat Intelligence Feeds
+- [BlackDome](https://blackdome.ai/products/threat-intel) - Attacker IP blocklist from BlackDome's own honeypots, as plain text or JSON. Free with an account, 72 hours behind live; live data is paid. The IP lookup and attack map need no account.
 - [CyberBriefing IOC Feeds API](https://cyberbriefing.info) - REST API with 63K+ active IOCs from 20+ feeds. Useful for cross-referencing honeypot-captured IPs and domains against known malicious indicators. Free tier available. ⚠ site unreachable when checked
 - [jamesbrine.com.au](https://www.jamesbrine.com.au) - CVE exploitation intelligence, daily IP threat feeds and STIX2 reports from a global honeypot sensor network.
 - [OffSeq Mirage Feed](https://feeds.offseq.com/) - Free daily attacker IPs, exploited CVEs, payload URLs and fingerprints from the OffSeq Mirage honeypot fleet, in firewall, SIEM, STIX 2.1 and MISP formats, CC BY 4.0.
