@@ -280,6 +280,7 @@ Discover more awesome lists at [sindresorhus/awesome](https://github.com/sindres
 - [honeyku](https://github.com/0x4D31/honeyku) - Heroku-based web honeypot that can be used to create and monitor fake HTTP endpoints (i.e. honeytokens).
 - [Lure](https://github.com/SilentMesh-Systems/Lure) - Self-hosted credential honeytokens that alert when a decoy credential is used.
 - [Tracebit Community Edition](https://tracebit.com/) - Online free canary tokens (AWS, SSH, Email, Web).
+- [trstctl](https://github.com/ctlplne/trstctl/blob/v0.7.5/docs/features/secrets.md#decoy-api-credentials) - Creates decoy API tokens that grant no access and trigger an alert on first use against the trstctl API.
 
 ### Anti-Honeypot / Honeypot Detection
 
