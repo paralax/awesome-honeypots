@@ -84,6 +84,7 @@ Discover more awesome lists at [sindresorhus/awesome](https://github.com/sindres
 - [honeyhttpd](https://github.com/bocajspear1/honeyhttpd) - Python-based web server honeypot builder.
 - [honeyup](https://github.com/LogoiLab/honeyup) - An uploader honeypot designed to look like poor website security.
 - [iis-honeypot](https://github.com/gncnpk/nemesiis-honeypot) - Low-interaction IIS honeypot for NemesIIS CVE-2026-142748, logs exploit attempts as JSON, publishes IoCs and sample logs, optional AbuseIPDB/Spamhaus reporting.
+- [Iron Dome](https://github.com/nickstrooo-bot/iron-dome-honeypot) - Passive web honeypot for small businesses: a fictional decoy website with a maze login, canary tripwires, a tarpit and plain-language owner reports, plus a cross-site Ledger that stitches repeat attackers across deployments. Free and open source (MIT), strictly passive — nothing is ever sent back at a visitor.
 - [Lophiid](https://github.com/mrheinen/lophiid/) - Distributed web application honeypot to interact with large scale exploitation attempts.
 - [mir4ge-nginx](https://github.com/b44x/mir4ge-nginx) - nginx module that sets honeypot traps for web scanners and AI pentest agents: believable decoy files, 404-burst detection, payload signatures and silent tarpit bans.
 - [MirageMesh](https://github.com/Parsa-Emami/Miragemesh) - Self-hosted HTTP honeypot monitoring with authenticated sensors, durable offline spooling, and scoped incident review.
