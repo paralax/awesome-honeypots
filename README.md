@@ -113,6 +113,7 @@ Discover more awesome lists at [sindresorhus/awesome](https://github.com/sindres
   - [WebDecoy](https://github.com/WebDecoy/wordpress-plugin) - Zero-configuration WordPress plugin with invisible honeypot fields, behavioral analysis, and SHA-256 proof-of-work challenges to detect bots, headless browsers, and automation frameworks.
   - [wordpot](https://github.com/gbrindisi/wordpot) - WordPress Honeypot.
 - Form / anti-spam honeypots (deception for bots, not attack engagement)
+  - [Cloudflare Edge Shield](https://github.com/pluginmd/cloudflare-edge-shield) - Multi-layer Cloudflare Workers edge anti-scraping defense featuring silent `/r/*` honeypot traps persisted for 26 hours in 64-shard SQLite Durable Objects, fake-browser/spoofed-bot detection, and Turnstile or WebCrypto SHA-256 proof-of-work verification.
   - [EoHoneypotBundle](https://github.com/eymengunay/EoHoneypotBundle) - Honeypot type for Symfony2 forms.
   - [FCaptcha](https://github.com/WebDecoy/FCaptcha) - Self-hosted CAPTCHA that acts as an inline honeypot, detecting bots and vision AI agents through 40+ behavioral signals, headless browser fingerprinting, and SHA-256 proof of work.
   - [Laravel Application Honeypot](https://github.com/msurguy/Honeypot) - Simple spam prevention package for Laravel applications.
