@@ -132,6 +132,7 @@ Discover more awesome lists at [sindresorhus/awesome](https://github.com/sindres
 - [OpenAIPot](https://github.com/referefref/OpenAIPot) - OpenAI API compatible honeypot gateway that serves lure API keys and prompt injection to attackers while passing valid requests through.
 - [PromptPot](https://github.com/ta-061/promptpot) - Low interaction honeypot imitating HTTP APIs of local LLM/AI services (Ollama, LM Studio, vLLM, Gradio, ComfyUI) and logging full requests including prompts, standalone or alongside T-Pot.
 - [TuringPot](https://github.com/tracebit-com/turingpot) - Web honeypot that detects AI agents and autonomous offensive frameworks by timing how quickly visitors solve puzzles, logging source IPs and JA4 fingerprints.
+- [DraugrTector](https://github.com/afernandesvigo/draugrtector) - Honeypot (web shop or fake Ethereum node, with Redis, Elasticsearch and Docker API decoys) that identifies the ARTEX agentic attack framework from server-side logs and can recover the real IP of the host running it behind a proxy.
 
 ### Service Honeypots
 
