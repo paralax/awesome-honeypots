@@ -82,6 +82,7 @@ Discover more awesome lists at [sindresorhus/awesome](https://github.com/sindres
 - [Google Hack Honeypot](http://ghh.sourceforge.net) - Designed to provide reconnaissance against attackers that use search engines as a hacking tool against your resources. ⚠ site down
 - [HellPot](https://github.com/yunginnanet/HellPot) - Honeypot that tries to crash the bots and clients that visit its location.
 - [honeyhttpd](https://github.com/bocajspear1/honeyhttpd) - Python-based web server honeypot builder.
+- [Honeyloop](https://github.com/arif-js/honeyloop) - Self-hosted Go dynamic HTTP honeypot and tarpit with YAML decoy personas, per-session canary tokens, infinite OpenAPI/JSON labyrinth, optional capped LLM mode, and firewall blocklist exports.
 - [honeyup](https://github.com/LogoiLab/honeyup) - An uploader honeypot designed to look like poor website security.
 - [iis-honeypot](https://github.com/gncnpk/nemesiis-honeypot) - Low-interaction IIS honeypot for NemesIIS CVE-2026-142748, logs exploit attempts as JSON, publishes IoCs and sample logs, optional AbuseIPDB/Spamhaus reporting.
 - [Lophiid](https://github.com/mrheinen/lophiid/) - Distributed web application honeypot to interact with large scale exploitation attempts.
