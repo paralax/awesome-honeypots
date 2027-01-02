@@ -6,6 +6,8 @@ There is no pre-established order of items in each category, the order is for co
 
 Discover more awesome lists at [sindresorhus/awesome](https://github.com/sindresorhus/awesome).
 
+You can also [search this list's GitHub repositories](https://browseawesome.com/lists/awesome-honeypots/) and filter them by language or last update.
+
 # Contents
 
 - [Awesome Honeypots](#awesome-honeypots-)
